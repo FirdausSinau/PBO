@@ -13,6 +13,12 @@ praktikum10/belajar/
 praktikum11/evidence/
 praktikum11/report/
 
+# Folder kerja lokal praktikum 13 - tidak perlu di-push
+praktikum13/evidence/
+praktikum13/report/
+praktikum13/generic.zip
+praktikum13/jdbc-dao-template/setup-db.ps1
+
 # Folder output compile
 out/
 bin/

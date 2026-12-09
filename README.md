@@ -22,3 +22,4 @@ D3 Teknik Informatika - Politeknik Negeri Bandung
 | **9** | Unit Testing dengan JUnit 5 | [`praktikum9/`](praktikum9/) | [`Laporan_PBO9.pdf`](praktikum9/Laporan_PBO9.pdf) |
 | **10** | Collections - List, Set, dan Generic Stack | [`praktikum10/`](praktikum10/) | [`Laporan_PBO10.pdf`](praktikum10/Laporan_PBO10.pdf) |
 | **11** | Java GUI dengan Swing | [`praktikum11/`](praktikum11/) | [`Laporan_PBO11.pdf`](praktikum11/Laporan_PBO11.pdf) |
+| **13** | Generic Programming & Clean Code | [`praktikum13/`](praktikum13/) | [`Laporan_PBO13.pdf`](praktikum13/Laporan_PBO13.pdf) |
