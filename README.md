@@ -23,3 +23,4 @@ D3 Teknik Informatika - Politeknik Negeri Bandung
 | **10** | Collections - List, Set, dan Generic Stack | [`praktikum10/`](praktikum10/) | [`Laporan_PBO10.pdf`](praktikum10/Laporan_PBO10.pdf) |
 | **11** | Java GUI dengan Swing | [`praktikum11/`](praktikum11/) | [`Laporan_PBO11.pdf`](praktikum11/Laporan_PBO11.pdf) |
 | **13** | Generic Programming & Clean Code | [`praktikum13/`](praktikum13/) | [`Laporan_PBO13.pdf`](praktikum13/Laporan_PBO13.pdf) |
+| **14** | Design Patterns - Tugas Latihan | [`praktikum 14/`](praktikum%2014/) | [`Laporan_Tugas_Latihan_Design_Pattern.pdf`](praktikum%2014/Laporan_Tugas_Latihan_Design_Pattern.pdf) |

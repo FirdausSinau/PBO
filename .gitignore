@@ -19,6 +19,15 @@ praktikum13/report/
 praktikum13/generic.zip
 praktikum13/jdbc-dao-template/setup-db.ps1
 
+# Folder kerja lokal praktikum 14 - tidak perlu di-push
+praktikum 14/laporan-tugas-latihan/
+praktikum 14/Java-Design-Patterns-Before-After.zip
+praktikum 14/SistemKantinBuOneng.zip
+praktikum 14/java-design-patterns-before-after/
+praktikum 14/SistemKantin/
+praktikum 14/Design Pattern - Sistem Pemesanan Kantin Bu Oneng.pdf
+praktikum 14/tugas-latihan/.github/
+
 # Folder output compile
 out/
 bin/
